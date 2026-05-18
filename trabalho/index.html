@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <title>JoJo's Bizarre Adventure </title>
+    
+    <link rel="icon" href="https://cdn-icons-png.flaticon.com/512/1828/1828884.png" type="image/png">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bangers&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+    <style>
+        
+
+        /* Seletor de Tag  */
+        body {
+            background-color: #130f26; /* Cor de fundo  */
+            color: #f4f0fa;            /* Cor geral do texto da página */
+            font-family: 'Poppins', sans-serif; /*  Troca da fonte padrão pela do Google Fonts */
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;          /* Estilização de texto  */
+        }
+
+        /*  Agrupamento de Tags */
+        h1, h2 {
+            font-family: 'Bangers', sans-serif; /* Fonte estilizada de quadrinhos para os títulos */
+            letter-spacing: 2px;               /* Outra estilização de texto  */
+        }
+
+        h1 {
+            color: #ffd700;            /*  Cor do título  */
+            font-size: 3rem;           /*  Modificação do tamanho do texto */
+            text-align: center;        /* Modificação do alinhamento do texto */
+            text-shadow: 3px 3px 0px #ff007f; /* Efeito de sombra rosa */
+            margin-bottom: 5px;
+        }
+
+        /* Seletor de tag  */
+        h2 {
+            color: #ff007f;            
+            font-size: 1.8rem;
+            border-bottom: 2px dashed #ffd700; /* Propriedade de borda decorativa embaixo do h2 */
+            padding-bottom: 5px;
+        }
+
+        /* Estilização do cabeçalho da página */
+        header {
+            background-color: #1c143d;
+            padding: 20px;
+            text-align: center;
+        }
+
+        header p {
+            font-style: italic;
+            color: #b2a4d4;
+        }
+
+        /* Estilização do menu de navegação */
+        nav ul {
+            list-style-type: none;    
+            padding: 0;
+            display: block;
+            text-align: center;
+        }
+
+        nav ul li {
+            display: inline-block;    
+            margin: 0 15px;
+        }
+
+        nav ul li a {
+            color: #00ffff;           
+            text-decoration: none;
+            font-weight: 600;
+            transition: all 0.3s ease; 
+        }
+
+        /*  Efeito Hover nos links */
+        nav ul li a:hover {
+            color: #ffd700;
+            text-shadow: 0 0 8px #ffd700;
+            text-transform: uppercase; /* Altera o texto para maiúsculo ao passar o mouse */
+        }
+
+        /* Estilização da tag de quebra de seção  */
+        hr {
+            border: 0;
+            height: 3px;
+            background-image: linear-gradient(to right, #ff007f, #ffd700, #00ffff);
+            margin: 30px 0;
+        }
+
+        /* Seletor de ID para delimitar */
+        #conteudo-principal {
+            max-width: 900px;          /*  Box Model  */
+            margin: 0 auto;            /* Box Model */
+            padding: 20px;             /* Box Model  */
+        }
+
+        /*  Seletor de Classe aplicado às seções de conteúdo */
+        .secao-card {
+            background-color: #1c143d;
+            padding: 25px;             /* Box Model propriedade 1: Padding */
+            margin-bottom: 25px;       /* Box Model propriedade 2: Margin */
+            border: 2px solid #ff007f; /*  Propriedade de Borda 1 */
+            border-radius: 12px;       /* Propriedade de Borda 2  */
+        }
+
+        /* Estilização de imagens dentro do artigo */
+        article img {
+            display: block;
+            max-width: 100%;
+            height: auto;
+            margin: 20px auto;
+            border: 4px solid #ffd700;  /* Borda dourada na imagem */
+            border-radius: 8px;
+        }
+
+        article p {
+            text-align: center;
+            font-size: 0.9rem;
+            color: #a496c7;
+        }
+
+        /*  Estilização de listas conforme ensinado em aula */
+        ul, ol {
+            padding-left: 20px;
+        }
+
+        ul li {
+            list-style-type: square;  
+            margin-bottom: 10px;
+        }
+
+        ol li {
+            margin-bottom: 12px;
+            color: #e2daf0;
+        }
+
+        ol li strong {
+            color: #00ffff;            
+        }
+
+        /* Estilização do Rodapé */
+        footer {
+            background-color: #0d0a1a;
+            text-align: center;
+            padding: 30px;
+            margin-top: 40px;
+        }
+
+        footer a {
+            color: #ff007f;
+            font-weight: bold;
+            text-decoration: underline;
+        }
+
+        footer a:hover {
+            color: #00ffff;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>JoJo's Bizarre Adventure</h1>
+        <p>Explore o universo bizarro e estiloso criado por Hirohiko Araki.</p>
+        
+        <nav>
+            <ul>
+                <li><a href="#sobre">Sobre a Obra</a></li>
+                <li><a href="#sistemas-combate">Sistemas de Combate</a></li>
+                <li><a href="#partes-cronologia">Cronologia das Partes</a></li>
+                <li><a href="#onde-assistir">Onde Assistir</a></li>
+                <li><a href="autor.html" style="color: #ffd700;">Conheça o Autor</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <hr> 
+    
+    <main id="conteudo-principal">
+
+        <section id="sobre" class="secao-card">
+            <h2>Uma Obra Bizarra e Genial</h2>
+            <p>
+                Escrito e ilustrado por <strong>Hirohiko Araki</strong> desde 1987, <em>JoJo's Bizarre Adventure</em> é 
+                uma das franquias de mangá e anime mais influentes e duradouras do mundo. A história é famosa por suas 
+                mudanças drásticas de protagonistas, vilões e cenários a cada nova parte, mantendo sempre o sobrenatural 
+                e a estratégia como pilares fundamentais.
+            </p>
+            <p>
+                Além das batalhas intensas, JoJo se destaca na cultura pop mundial por sua estética única, poses altamente 
+                estilizadas (inspiradas no mundo da moda de alta costura) e dezenas de referências a bandas e músicas de 
+                Rock clássico.
+            </p>
+
+            <article>
+                <img src="gyro.png" 
+                     alt="Ilustração de Gyro Zeppeli, personagem de JoJo parte 7 usando a técnica Spin" 
+                     width="600">
+                <p><em>O estilo visual marcante e as cores vibrantes são marcas registradas do universo de JoJo.</em></p>
+            </article>
+        </section>
+
+        <hr>
+
+        <section id="sistemas-combate" class="secao-card">
+            <h2>Sistemas de Combate Únicos</h2>
+            <p>Ao longo das gerações, os personagens de JoJo utilizaram diferentes formas de energia e manifestações físicas para lutar:</p>
+            
+            <ul>
+                <li><strong>Hamon (Ondas):</strong> Uma técnica de respiração ancestral que produz ondas de energia idênticas à luz do sol, usada principalmente para combater vampiros e os Homens do Pilar nas duas primeiras partes.</li>
+                <li><strong>Stands:</strong> A manifestação física e espiritual do poder do usuário. Cada Stand possui uma habilidade única, que varia de força bruta a controle do tempo e da realidade (introduzido na Parte 3).</li>
+                <li><strong>Spin (Rotação):</strong> Uma técnica baseada na Proporção Áurea que utiliza a rotação perfeita de objetos (como esferas de aço) para gerar energia destrutiva e efeitos gravitacionais (introduzido na Parte 7).</li>
+            </ul>
+        </section>
+
+        <hr>
+
+        <section id="partes-cronologia" class="secao-card">
+            <h2>A Linhagem Joestar (Ordem das Partes do Anime)</h2>
+            <p>Cada parte de JoJo acompanha um membro diferente da família Joestar, cujo nome ou apelido sempre resulta no acrônimo "JoJo". Veja a ordem cronológica adaptada para anime:</p>
+            
+            <ol>
+                <li><strong>Phantom Blood:</strong> Protagonizada por Jonathan Joestar na Inglaterra vitoriana, iniciando a rivalidade eterna contra Dio Brando.</li>
+                <li><strong>Battle Tendency:</strong> Acompanha o carismático Joseph Joestar na década de 1930 lutando contra deuses astecas milenares.</li>
+                <li><strong>Stardust Crusaders:</strong> Introduz os Stands. Jotaro Kujo viaja até o Egito para derrotar o retorno de DIO.</li>
+                <li><strong>Diamond is Unbreakable:</strong> Josuke Higashikata protege a pacata cidade de Morioh de um assassino em série que possui um Stand.</li>
+                <li><strong>Golden Wind:</strong> Giorno Giovanna tenta subir nos rankings da máfia italiana para transformá-la em uma organização justa.</li>
+                <li><strong>Stone Ocean:</strong> Jolyne Cujoh, a primeira protagonista feminina, tenta escapar de uma prisão de segurança máxima na Flórida.</li>
+            </ol>
+        </section>
+
+    </main>
+
+    <hr>
+
+    <footer id="onde-assistir">
+        <h2>Onde Assistir Oficialmente?</h2>
+        <p>Você pode assistir todas as temporadas adaptadas na <a href="https://www.crunchyroll.com" target="_blank" rel="noopener noreferrer">Crunchyroll</a>.</p>
+        <br>
+       
+    </footer>
+
+</body>
+</html>
